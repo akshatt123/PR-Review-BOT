@@ -1,0 +1,291 @@
+:root {
+  color-scheme: light;
+  --bg: #f4efe7;
+  --panel: rgba(255, 251, 245, 0.88);
+  --panel-strong: #fffaf2;
+  --text: #1d1b18;
+  --muted: #635b4d;
+  --line: rgba(90, 76, 54, 0.14);
+  --accent: #bc5f04;
+  --success: #287458;
+  --warning: #9a5d10;
+  --danger: #9b2c2c;
+  --shadow: 0 20px 60px rgba(76, 53, 26, 0.12);
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  background:
+    radial-gradient(circle at top left, rgba(243, 197, 140, 0.32), transparent 30%),
+    linear-gradient(160deg, #f9f3ea 0%, #efe4d2 100%);
+  color: var(--text);
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+button,
+input {
+  font: inherit;
+}
+
+#root {
+  min-height: 100vh;
+}
+
+.app-shell {
+  display: grid;
+  grid-template-columns: 300px minmax(0, 1fr);
+  min-height: 100vh;
+}
+
+.sidebar {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  padding: 32px 24px;
+  background: rgba(39, 27, 14, 0.92);
+  color: #fff6e9;
+}
+
+.sidebar h1,
+.hero-card h2,
+.panel h2,
+.panel h3,
+.pr-card h4 {
+  margin: 0;
+  font-family: Georgia, "Times New Roman", serif;
+}
+
+.sidebar-copy,
+.hero-copy,
+.summary-text,
+.lead-text,
+.panel p {
+  color: var(--muted);
+}
+
+.sidebar-copy {
+  color: rgba(255, 246, 233, 0.76);
+}
+
+.eyebrow {
+  margin: 0 0 8px;
+  text-transform: uppercase;
+  letter-spacing: 0.12em;
+  font-size: 0.75rem;
+}
+
+.nav-list {
+  display: grid;
+  gap: 10px;
+}
+
+.nav-link {
+  padding: 12px 14px;
+  border: 1px solid rgba(255, 246, 233, 0.12);
+  border-radius: 14px;
+  color: rgba(255, 246, 233, 0.86);
+}
+
+.nav-link.active {
+  background: rgba(255, 246, 233, 0.14);
+  color: white;
+}
+
+.content-panel {
+  padding: 28px;
+}
+
+.page-stack {
+  display: grid;
+  gap: 24px;
+}
+
+.hero-card,
+.panel,
+.pr-card {
+  border: 1px solid var(--line);
+  border-radius: 24px;
+  background: var(--panel);
+  box-shadow: var(--shadow);
+}
+
+.hero-card {
+  display: grid;
+  gap: 24px;
+  padding: 28px;
+}
+
+.metric-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 16px;
+}
+
+.metric-card {
+  padding: 18px;
+  border-radius: 18px;
+  background: rgba(255, 250, 242, 0.88);
+  border: 1px solid var(--line);
+}
+
+.metric-card span,
+.pr-card p,
+.simple-list,
+.mono-label {
+  color: var(--muted);
+}
+
+.metric-card strong {
+  display: block;
+  margin-top: 8px;
+  font-size: 2rem;
+}
+
+.panel {
+  padding: 24px;
+}
+
+.panel-spacious {
+  padding: 28px;
+}
+
+.panel-header,
+.pr-card-row {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 16px;
+}
+
+.card-list,
+.finding-list,
+.settings-form {
+  display: grid;
+  gap: 16px;
+}
+
+.pr-card {
+  display: grid;
+  gap: 14px;
+  padding: 20px;
+  transition: transform 0.2s ease, border-color 0.2s ease;
+}
+
+.pr-card:hover {
+  transform: translateY(-2px);
+  border-color: rgba(188, 95, 4, 0.34);
+}
+
+.status-pill {
+  display: inline-flex;
+  align-items: center;
+  padding: 8px 12px;
+  border-radius: 999px;
+  font-size: 0.82rem;
+  text-transform: capitalize;
+  background: #eee4d6;
+}
+
+.status-pill-success {
+  color: var(--success);
+  background: rgba(40, 116, 88, 0.12);
+}
+
+.status-pill-warning {
+  color: var(--warning);
+  background: rgba(154, 93, 16, 0.12);
+}
+
+.status-pill-danger {
+  color: var(--danger);
+  background: rgba(155, 44, 44, 0.12);
+}
+
+.status-pill-neutral {
+  color: #5d4a34;
+  background: rgba(93, 74, 52, 0.12);
+}
+
+.grid-two {
+  display: grid;
+  grid-template-columns: 1.5fr 1fr;
+  gap: 24px;
+}
+
+.finding-card {
+  padding: 18px;
+  border: 1px solid var(--line);
+  border-radius: 18px;
+  background: var(--panel-strong);
+}
+
+.mono-label {
+  font-family: "Courier New", Courier, monospace;
+  font-size: 0.9rem;
+}
+
+.simple-list {
+  margin: 0;
+  padding-left: 18px;
+  display: grid;
+  gap: 10px;
+}
+
+.settings-form label {
+  display: grid;
+  gap: 8px;
+}
+
+.settings-form input[type="text"],
+.settings-form input:not([type="checkbox"]) {
+  width: 100%;
+  padding: 12px 14px;
+  border: 1px solid var(--line);
+  border-radius: 14px;
+  background: white;
+}
+
+.checkbox-row {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.primary-button {
+  width: fit-content;
+  padding: 12px 18px;
+  border: 0;
+  border-radius: 999px;
+  background: linear-gradient(135deg, #bc5f04, #d7892b);
+  color: white;
+  cursor: pointer;
+}
+
+.save-note {
+  color: var(--success);
+}
+
+@media (max-width: 980px) {
+  .app-shell {
+    grid-template-columns: 1fr;
+  }
+
+  .sidebar {
+    gap: 24px;
+  }
+
+  .grid-two,
+  .metric-grid {
+    grid-template-columns: 1fr;
+  }
+}
