@@ -303,27 +303,4 @@ Benefits for organizations:
 - automated tests for backend services and frontend UI
 - manual rerun action from the dashboard
 
-## Useful Commands
-
-```bash
-npm install
-npm run dev:backend
-npm run dev:frontend
-npm run build --workspace backend
-npm run build --workspace frontend
-ngrok http 4000
-```
-
-## Security Notes
-
-- Never commit your real `.env` file
-- Never commit your GitHub token or Gemini API key
-- If any key was shared publicly during development, rotate it before publishing the project
-
-## Docs
-
-- [PROJECT_GUIDE.md](./PROJECT_GUIDE.md)
-- [GitHub Personal Access Tokens](https://docs.github.com/en/github/authenticating-to-github/creating-a-personal-access-token)
-- [Fine-grained Token Permissions](https://docs.github.com/en/rest/overview/permissions-required-for-fine-grained-personal-access-tokens)
-- [GitHub Pull Requests REST API](https://docs.github.com/en/rest/pulls/pulls)
-- [GitHub Issue Comments REST API](https://docs.github.com/en/rest/issues/comments)
+[GitHub Issue Comments REST API](https://docs.github.com/en/rest/issues/comments)
